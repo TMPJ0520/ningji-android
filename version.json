@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.3.2",
-  "apkUrl": "https://raw.githubusercontent.com/TMPJ0520/ningji-android/v1.3.2/apk/ningji-1.3.2.zip",
-  "apkUrlFallback": "https://github.com/TMPJ0520/ningji-android/releases/download/v1.3.2/ningji.apk",
-  "size": 1347947,
-  "notes": "更新下载双源自动切换；不再停在 0%；新增浏览器下载兜底"
+  "versionCode": 9,
+  "versionName": "1.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/TMPJ0520/ningji-android/v1.4.0/apk/ningji-1.4.0.zip",
+  "apkUrlFallback": "https://github.com/TMPJ0520/ningji-android/releases/download/v1.4.0/ningji.apk",
+  "size": 1352043,
+  "notes": "首页新增学期倒计时；个性化与小组件独立入口；深色主题生效；导航坞开关与四种样式"
 }
