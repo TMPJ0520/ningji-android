@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.1",
-  "apkUrl": "https://github.com/TMPJ0520/ningji-android/releases/download/v1.2.1/ningji.apk",
-  "notes": "修复设置登录密码失败；关于页排版与字体统一；验证码行等高对齐"
+  "versionCode": 5,
+  "versionName": "1.2.2",
+  "apkUrl": "https://github.com/TMPJ0520/ningji-android/releases/download/v1.2.2/ningji.apk",
+  "notes": "更新源内置并自动检测；新增下载进度条；修复设置登录密码"
 }
