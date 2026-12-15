@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "1.4.2",
-  "apkUrl": "https://raw.githubusercontent.com/TMPJ0520/ningji-android/v1.4.2/apk/ningji-1.4.2.apk",
-  "apkUrlFallback": "https://github.com/TMPJ0520/ningji-android/releases/download/v1.4.2/ningji.apk",
+  "versionCode": 12,
+  "versionName": "1.4.3",
+  "apkUrl": "https://raw.githubusercontent.com/TMPJ0520/ningji-android/v1.4.3/apk/ningji-1.4.3.apk",
+  "apkUrlFallback": "https://github.com/TMPJ0520/ningji-android/releases/download/v1.4.3/ningji.apk",
   "size": 1356139,
-  "notes": "导航坞玻璃样式在不支持模糊的设备上兜底可见；隐藏更彻底；个性化页显示版本"
+  "notes": "柔光玻璃按参考重做：偏白雾面坞体 + 选中项玻璃气泡与图标柔光晕"
 }
