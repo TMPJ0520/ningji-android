@@ -1,8 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.4.3",
-  "apkUrl": "https://raw.githubusercontent.com/TMPJ0520/ningji-android/v1.4.3/apk/ningji-1.4.3.apk",
-  "apkUrlFallback": "https://github.com/TMPJ0520/ningji-android/releases/download/v1.4.3/ningji.apk",
-  "size": 1356139,
-  "notes": "柔光玻璃按参考重做：偏白雾面坞体 + 选中项玻璃气泡与图标柔光晕"
+  "versionCode": 15,
+  "versionName": "1.5.2",
+  "apkUrl": "https://raw.githubusercontent.com/TMPJ0520/ningji-android/v1.5.2/apk/ningji-1.5.2.apk",
+  "apkUrlFallback": "https://github.com/TMPJ0520/ningji-android/releases/download/v1.5.2/ningji.apk",
+  "size": 1372743,
+  "sha256": "12d5625bc528e4353c73d5c90ea05ee7974616d885b624f403442c25a93ca8dd",
+  "notes": "新建作业与实验报告可关联课程，待办支持分组、单独显示和筛选排序。改进头像保存与资料编辑，支持注册设密和原密码修改。优化导航栏、自动检查和应用内下载安装。"
 }
