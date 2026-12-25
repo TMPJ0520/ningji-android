@@ -1,9 +1,9 @@
 {
-  "versionCode": 18,
-  "versionName": "2.0.2",
-  "apkUrl": "https://raw.githubusercontent.com/TMPJ0520/ningji-android/v2.0.2/apk/zhiqi-2.0.2.apk",
-  "apkUrlFallback": "https://github.com/TMPJ0520/ningji-android/releases/download/v2.0.2/zhiqi-2.0.2.apk",
-  "size": 8930732,
-  "sha256": "f1d6c6d68c2f3d1d5974729894334c4e6983140da0be7f01c7096c038fff76d7",
-  "notes": "柠纪更名为知栖，启用青柠书包图标。新增题库、文档导入、练习与模考，统一玻璃面板和胶囊按钮，支持自定义学期起止日期。改进应用内更新检查与下载。社区投稿与云端题库同步尚待开通。"
+  "versionCode": 19,
+  "versionName": "2.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/TMPJ0520/ningji-android/v2.0.3/apk/zhiqi-2.0.3.apk",
+  "apkUrlFallback": "https://github.com/TMPJ0520/ningji-android/releases/download/v2.0.3/zhiqi-2.0.3.apk",
+  "size": 8934828,
+  "sha256": "054d89914a0d2bb4c39acc5203edf944f1b1ff7e5042be8998780d90616c306e",
+  "notes": "改用浅色半透明胶囊按钮，统一「我的」页面。修复部分图标和勾选框颜色未跟随主题的问题。首页学习完成度合并统计本学期待办与学习任务，完成或撤销后实时刷新。"
 }
