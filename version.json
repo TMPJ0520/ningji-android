@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "2.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/TMPJ0520/ningji-android/v2.0.3/apk/zhiqi-2.0.3.apk",
-  "apkUrlFallback": "https://github.com/TMPJ0520/ningji-android/releases/download/v2.0.3/zhiqi-2.0.3.apk",
-  "size": 8934828,
-  "sha256": "054d89914a0d2bb4c39acc5203edf944f1b1ff7e5042be8998780d90616c306e",
-  "notes": "改用浅色半透明胶囊按钮，统一「我的」页面。修复部分图标和勾选框颜色未跟随主题的问题。首页学习完成度合并统计本学期待办与学习任务，完成或撤销后实时刷新。"
+  "versionCode": 20,
+  "versionName": "2.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/TMPJ0520/ningji-android/v2.0.4/apk/zhiqi-2.0.4.apk",
+  "apkUrlFallback": "https://github.com/TMPJ0520/ningji-android/releases/download/v2.0.4/zhiqi-2.0.4.apk",
+  "size": 8943163,
+  "sha256": "50618ced7792e9686495cbf6de90e6ee1c4e9c75891c103f397cc64acf654e85",
+  "notes": "新增重庆城市科技学院教务课表导入（试用）与粘贴导入，优化期末考试开关。AI 出题可自定题量、分批生成，未提供参考答案的题目支持 AI 辅助判卷与人工复核。教务网站使用 HTTP，请在可信网络自行登录。"
 }
