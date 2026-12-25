@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "1.5.2",
-  "apkUrl": "https://raw.githubusercontent.com/TMPJ0520/ningji-android/v1.5.2/apk/ningji-1.5.2.apk",
-  "apkUrlFallback": "https://github.com/TMPJ0520/ningji-android/releases/download/v1.5.2/ningji.apk",
-  "size": 1372743,
-  "sha256": "12d5625bc528e4353c73d5c90ea05ee7974616d885b624f403442c25a93ca8dd",
-  "notes": "新建作业与实验报告可关联课程，待办支持分组、单独显示和筛选排序。改进头像保存与资料编辑，支持注册设密和原密码修改。优化导航栏、自动检查和应用内下载安装。"
+  "versionCode": 18,
+  "versionName": "2.0.2",
+  "apkUrl": "https://raw.githubusercontent.com/TMPJ0520/ningji-android/v2.0.2/apk/zhiqi-2.0.2.apk",
+  "apkUrlFallback": "https://github.com/TMPJ0520/ningji-android/releases/download/v2.0.2/zhiqi-2.0.2.apk",
+  "size": 8930732,
+  "sha256": "f1d6c6d68c2f3d1d5974729894334c4e6983140da0be7f01c7096c038fff76d7",
+  "notes": "柠纪更名为知栖，启用青柠书包图标。新增题库、文档导入、练习与模考，统一玻璃面板和胶囊按钮，支持自定义学期起止日期。改进应用内更新检查与下载。社区投稿与云端题库同步尚待开通。"
 }
